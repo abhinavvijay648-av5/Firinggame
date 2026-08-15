@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #07110b;
+    color: white;
+}
+
+header {
+    background: #0b1f12;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #35ff70;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #07110b, #123d20);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 35px;
+}
+
+.play-button,
+.game-button {
+    display: inline-block;
+    background: #20c957;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.play-button:hover,
+.game-button:hover {
+    background: #16a846;
+}
+
+.games {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.games h2 {
+    margin-bottom: 30px;
+}
+
+.game-card {
+    max-width: 350px;
+    margin: auto;
+    padding: 25px;
+    background: #102719;
+    border-radius: 15px;
+}
+
+.game-image {
+    font-size: 80px;
+    padding: 30px;
+}
+
+.game-card h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.game-card p {
+    margin-bottom: 25px;
+}
+
+.about {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #0b1f12;
+}
